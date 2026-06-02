@@ -13,6 +13,9 @@ build/
 # IDE
 .vscode/
 .idea/
+.claude/
+.agents/
+.playwright-mcp/
 
 # OS
 Thumbs.db
@@ -24,3 +27,10 @@ npm-debug.log*
 
 # Coverage
 coverage/
+
+# Test outputs
+playwright-report/
+test-results/
+
+# Temporary
+my-clone/
